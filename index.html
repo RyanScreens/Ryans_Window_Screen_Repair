@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ryan's Window Screen Repair</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f8fafc;
+    color:#333;
+    line-height:1.6;
+}
+
+header{
+    background:#1f4e79;
+    color:white;
+    text-align:center;
+    padding:50px 20px;
+}
+
+.logo{
+    width:90px;
+    height:105px;
+    margin:0 auto 15px auto;
+    border:4px solid white;
+    background:white;
+    position:relative;
+}
+
+.logo::before{
+    content:"";
+    position:absolute;
+    left:50%;
+    top:0;
+    bottom:0;
+    width:3px;
+    background:#1f4e79;
+    transform:translateX(-50%);
+}
+
+.logo::after{
+    content:"";
+    position:absolute;
+    top:50%;
+    left:0;
+    right:0;
+    height:3px;
+    background:#1f4e79;
+    transform:translateY(-50%);
+}
+
+.container{
+    max-width:1000px;
+    margin:auto;
+    padding:30px 20px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,.08);
+    margin-bottom:25px;
+}
+
+.highlight{
+    background:#eef7ff;
+    border-left:5px solid #1f4e79;
+}
+
+h1,h2,h3{
+    color:#1f4e79;
+}
+
+.hero h1{
+    color:white;
+}
+
+.tagline{
+    font-style:italic;
+    font-size:1.3rem;
+    margin:10px 0;
+}
+
+input, select{
+    width:100%;
+    padding:10px;
+    margin-top:5px;
+    margin-bottom:10px;
+}
+
+.total{
+    background:#eef7ff;
+    padding:20px;
+    border-radius:8px;
+    text-align:center;
+    font-size:28px;
+    font-weight:bold;
+    color:#1f4e79;
+    margin-top:20px;
+}
+
+.screen-box{
+    border:1px solid #ddd;
+    border-radius:8px;
+    padding:15px;
+    margin-top:15px;
+}
+
+.service-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:15px;
+}
+
+.service{
+    background:white;
+    border:1px solid #ddd;
+    padding:15px;
+    border-radius:8px;
+}
+
+footer{
+    background:#183a5a;
+    color:white;
+    text-align:center;
+    padding:25px;
+    margin-top:30px;
+}
+
+a{
+    color:inherit;
+}
+
+@media(max-width:768px){
+    header{
+        padding:40px 15px;
+    }
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+
+<div class="logo"></div>
+
+<h1>Ryan's Window Screen Repair</h1>
+
+<div class="tagline">
+Keeping Bugs Out. Letting Fresh Air In.
+</div>
+
+<p>Bellmore • Merrick • East Meadow • Nassau County</p>
+
+<br>
+
+<p>📞 (516) 698-4686</p>
+<p>📧 R.J.Patriot1@gmail.com</p>
+
+</header>
+
+<div class="container">
+
+<div class="card highlight">
+<h2>Meet Ryan</h2>
+<p>
+Hi, I'm Ryan, a Nassau County resident and current hardware store employee
+with hands-on experience repairing and replacing window and door screens.
+I started Ryan's Window Screen Repair to provide affordable, reliable,
+and honest screen repair services for homeowners throughout Bellmore,
+Merrick, East Meadow, and surrounding communities.
+</p>
+</div>
+
+<div class="card">
+<h2>Transparent Pricing</h2>
+
+<p>Every estimate uses the same simple formula:</p>
+
+<h3 style="text-align:center;margin:15px 0;">
+(Length + Width) × Material Rate
+</h3>
+
+<ul>
+<li>Regular Black Mesh: $0.55 per inch</li>
+<li>Regular Gray Mesh: $0.55 per inch</li>
+<li>Black Pet Screen: $0.75 per inch</li>
+</ul>
+
+<br>
+
+<p><strong>Example:</strong></p>
+
+<p>
+24" × 30" Regular Black Mesh
+</p>
+
+<p>
+<strong>(24 + 30) × $0.55 = $29.70</strong>
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>Instant Estimate Calculator</h2>
+
+<label>
+<strong>How Many Screens Need Repair?</strong>
+</label>
+
+<input
+type="number"
+id="screenCount"
+min="1"
+max="25"
+value="1"
+>
+
+<div id="screensContainer"></div>
+
+<div id="totalBox" class="total">
+Total Estimate: $0.00
+</div>
+
+<p style="margin-top:15px;">
+Estimates are based on customer-provided measurements.
+Additional frame repairs may affect final pricing.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>Services Offered</h2>
+
+<div class="service-grid">
+
+<div class="service">✅ Window Screen Repair</div>
+
+<div class="service">✅ Screen Door Repair</div>
+
+<div class="service">✅ Pet Screen Upgrades</div>
+
+<div class="service">✅ Torn Screen Replacement</div>
+
+<div class="service">✅ Multiple Screen Projects</div>
+
+<div class="service">✅ Residential Rescreening</div>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<h2>Accepted Payment Methods</h2>
+
+<p>💵 Cash</p>
+<p>📱 Venmo</p>
+<p>⚡ Zelle</p>
+
+</div>
+
+<div class="card">
+
+<h2>Contact Ryan</h2>
+
+<p>
+📞 <a href="tel:5166984686">(516) 698-4686</a>
+</p>
+
+<p>
+📧 <a href="mailto:R.J.Patriot1@gmail.com">
+R.J.Patriot1@gmail.com
+</a>
+</p>
+
+<p>
+Serving Bellmore, Merrick, East Meadow, and surrounding Nassau County communities.
+</p>
+
+</div>
+
+</div>
+
+<footer>
+
+<h3 style="color:white;">
+Ryan's Window Screen Repair
+</h3>
+
+<p>
+Keeping Bugs Out. Letting Fresh Air In.
+</p>
+
+<p>
+(516) 698-4686
+</p>
+
+</footer>
+
+<script>
+
+const countInput =
+document.getElementById('screenCount');
+
+const container =
+document.getElementById('screensContainer');
+
+function buildScreens(){
+
+const count =
+parseInt(countInput.value) || 1;
+
+container.innerHTML = '';
+
+for(let i = 1; i <= count; i++){
+
+const div =
+document.createElement('div');
+
+div.className = 'screen-box';
+
+div.innerHTML = `
+<h3>Screen ${i}</h3>
+
+<label>Length (inches)</label>
+<input type="number" min="1" id="length${i}">
+
+<label>Width (inches)</label>
+<input type="number" min="1" id="width${i}">
+
+<label>Screen Type</label>
+
+<select id="type${i}">
+<option value="0.55">Regular Black Mesh</option>
+<option value="0.55">Regular Gray Mesh</option>
+<option value="0.75">Black Pet Screen</option>
+</select>
+
+<div id="price${i}">
+Screen Estimate: $0.00
+</div>
+`;
+
+container.appendChild(div);
+}
+
+attachEvents();
+calculate();
+}
+
+function attachEvents(){
+
+container
+.querySelectorAll('input,select')
+.forEach(el => {
+
+el.addEventListener('input', calculate);
+el.addEventListener('change', calculate);
+
+});
+
+}
+
+function calculate(){
+
+const count =
+parseInt(countInput.value) || 1;
+
+let total = 0;
+
+for(let i = 1; i <= count; i++){
+
+const length =
+parseFloat(
+document.getElementById(`length${i}`)?.value
+) || 0;
+
+const width =
+parseFloat(
+document.getElementById(`width${i}`)?.value
+) || 0;
+
+const rate =
+parseFloat(
+document.getElementById(`type${i}`)?.value
+) || 0;
+
+const price =
+(length + width) * rate;
+
+total += price;
+
+document.getElementById(`price${i}`)
+.innerHTML =
+`Screen Estimate: $${price.toFixed(2)}`;
+}
+
+document.getElementById('totalBox')
+.innerHTML =
+`Total Estimate: $${total.toFixed(2)}`;
+
+}
+
+countInput.addEventListener('change', buildScreens);
+
+buildScreens();
+
+</script>
+
+</body>
+</html>
